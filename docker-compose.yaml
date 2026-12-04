@@ -1,0 +1,7 @@
+services:
+  ssh-server:
+    image: rastasheep/ubuntu-sshd:18.04
+    container_name: ssh-lab
+    ports:
+      - "127.0.0.1:2222:22" # <--- Вот магия!
+    restart: unless-stopped

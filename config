@@ -1,0 +1,5 @@
+Host lab
+    HostName localhost
+    User root
+    Port 2222
+    IdentityFile ~/.ssh/id_lab
